@@ -40,7 +40,7 @@
 
 <a href="https://engineer-e.github.io/Childhood-Memory/astrology/mybirthchart.html" target="_blank" rel="noopener noreferrer">
    <img
-    src="https://img.shields.io/badge/♒கும்ப-Birth_Chart-purple?style=for-the-badge&logo=github"
+    src="https://img.shields.io/badge/♒Aqua-Birth_Chart-purple?style=for-the-badge&logo=github"
     alt="Birth Chart"
   >
 </a>
