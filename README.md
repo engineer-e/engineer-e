@@ -38,7 +38,7 @@
   >
 </a>
 
-<a href="https://engineer-e.github.io/Childhood-Memory/astrology/mybirthchart.html" target="_blank" rel="noopener noreferrer">
+<a href="https://youtu.be/8mVGzQlHY0E?si=vtaGFuLgkaOPrNMX" target="_blank" rel="noopener noreferrer">
    <img
     src="https://img.shields.io/badge/♒Aqua-Birth_Chart-purple?style=for-the-badge&logo=github"
     alt="Birth Chart"
