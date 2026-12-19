@@ -125,6 +125,9 @@ flowchart TD
 - 💎 Discover hidden bonus stages.
 - 👑 Reach the final level.
 
+
+[![Watch the video](https://img.youtube.com/vi/-TyVjH5A4TI/maxresdefault.jpg)](https://youtu.be/-TyVjH5A4TI?si=LH9hb_7rhKfJmS1k)
+
 <p align="center">
   <img src="https://img.shields.io/badge/ALL_THE_BEST-ADVENTURER!-success?style=for-the-badge" alt="ALL THE BEST"/>
 </p>
