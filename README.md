@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  ### ⚔️ WELCOME, ADVENTURER!
+  <h3> ⚔️ WELCOME, ADVENTURER!</h3>
   Explore the JOPAYIN universe.
   <br/>
   Complete challenges • Unlock levels • Reach the final stage
