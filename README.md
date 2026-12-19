@@ -126,7 +126,7 @@ flowchart TD
 - 👑 Reach the final level.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GOOD_LUCK-ADVENTURER!-success?style=for-the-badge" alt="Good Luck"/>
+  <img src="https://img.shields.io/badge/ALL_THE_BEST-ADVENTURER!-success?style=for-the-badge" alt="ALL THE BEST"/>
 </p>
 
 <p align="center">
