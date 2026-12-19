@@ -118,21 +118,6 @@ flowchart TD
 
 ---
 
-## 📊 PLAYER STATISTICS
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=engineer-e&label=TOTAL+PROFILE+VISITS&color=8A2BE2&style=flat-square" alt="Profile Visits"/>
-</p>
-
-| 🏅 Statistics | 📈 Status |
-|:---|:---|
-| Available levels | 22 |
-| Profile visits | See counter above |
-| Individual level clicks | Not tracked |
-| Unique players | Not available |
-| Player identity | Not available |
-
----
 
 ## 🎖️ YOUR MISSION
 
