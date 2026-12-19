@@ -1,0 +1,395 @@
+
+ 🧠 Thought: ⚡ Before joining Electronic Engineering
+
+
+| 🧠⚡ **“Electronics looks interesting…** 🔍 | 🧠⚡ **“Electronics looks interesting…** | 
+| --- | --- |
+| I want to know how 🏭 machines, 🔌 circuits, 🤖 robots, and 💻 computers actually work inside. 🌿🍃 The same principle exists in nature — in leaves, 🌳 trees, 🌱 plants, 🧬 living species, 👨 humans, and 🐾 animals, where ⚡ energy, signals, and connections flow through everything; this is the **core of nature** 🌍✨. 👁️ But human beings are mostly limited by their senses 👂👀✋👃👅 and often remain stuck inside what their sensors can detect. 🌎 My position on Earth is only one point, but 🌌 in the universe, positions and forms of existence may be completely different — it could be 🤖 AI, humanoid robots, or unknown species beyond us. 🧩 A designed species may not be able to think or feel beyond its built-in senses, and 🚀 many are trying to go beyond those limits. 📏 Based on human sensing, we define ranges — from **10⁻⁵⁰ to 10⁵⁰** — to process and understand reality, but ♾️ reality itself may exist far beyond those limits. 💡✨ *How does invisible energy become visible action — in machines, in life, and across the universe?* ⚡➡️💡➡️🤖➡️🌍➡️🌌” |  🔍 I want to know how 🏭 machines, 🔌 circuits, 🤖 robots, and 💻 computers actually work inside. 🌿🍃 The same principle exists in nature — in leaves 🌳, plants 🌱, humans 👨, and animals 🐾 — where ⚡ energy, signals, and connections flow through everything; this is the **core of nature** 🌍✨. 👁️ But human beings are limited by their senses 👂👀✋👃👅 and the environment around them 🌫️, often trapped inside what their sensors can detect. 🌎 My position on Earth is only one point, but 🌌 in the universe there may be countless forms of existence — 🤖 AI, humanoid robots, or unknown species. 🚀 To find what exists **beyond sensors and beyond environment**, the way is through 🔬 science, 📡 instruments, 🧮 mathematics, 🧠 imagination, and 🤖 artificial intelligence, because these extend our natural senses. 🎲 The probability of discovering beyond our senses depends on how much evidence we gather, how far we expand our tools, and how open our models are to the unknown. ♾️ Human sensing may define ranges like **10⁻⁵⁰ to 10⁵⁰** 📏, but reality itself may stretch far beyond those boundaries. 💡✨ *The journey is not only to sense more, but to understand what cannot yet be sensed.* ⚡➡️🔬➡️🤖➡️🌍➡️🌌 |
+
+
+
+ <a href="https://eap.bl.uk/search?query=siddhar">Siddhar Proof</a>,<a href="https://tamildigitallibrary.in/book-search-new?sub_cat_id=12&cat_id=22&sub_cat_name=%E0%AE%93%E0%AE%B2%E0%AF%88%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%9F%E0%AE%BF
+">ஓலைச்சுவடி</a>, <a href="https://vedicheritage.gov.in/">Vedic</a>, <a href="https://www.omniglot.com/">Omniglot</a>, <a href="https://www.unicode.org/charts/">Unicode</a>,  Spiderman 1994
+
+[![Spiderman 1994 animated series Tamil](https://img.youtube.com/vi/shu8CTGgTM0/maxresdefault.jpg)](https://youtu.be/shu8CTGgTM0?si=jPuYyD16iG7USVFX)
+
+|Title | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 |
+|---| ------ | ------ | ------ | ------ | ------ | ------ |
+| Hobgoblin | [![Spiderman 1994 animated series Tamil](https://img.youtube.com/vi/3mFMBYn05SE/hqdefault.jpg)](http://www.youtube.com/watch?v=3mFMBYn05SE "Spiderman 1994 animated series Tamil") | [![Spiderman 1994 animated series தமிழ் Hobgoblin  part -2](https://img.youtube.com/vi/cUTH5rA_rB8/hqdefault.jpg)](http://www.youtube.com/watch?v=cUTH5rA_rB8 "Spiderman 1994 animated series தமிழ் Hobgoblin  part -2") | [![Spiderman 1994 animated series தமிழ்  Hobgoblin part -3](https://img.youtube.com/vi/D7v-D8aQ-nQ/hqdefault.jpg)](http://www.youtube.com/watch?v=D7v-D8aQ-nQ "Spiderman 1994 animated series தமிழ்  Hobgoblin part -3") | [![Spiderman 1994 animated series தமிழ் Hobgoblin part-4](https://img.youtube.com/vi/EPFDTD81ZAc/hqdefault.jpg)](http://www.youtube.com/watch?v=EPFDTD81ZAc "Spiderman 1994 animated series தமிழ் Hobgoblin part-4") | [![Spiderman 1994 animated series தமிழ் Hobgoblin part -5](https://img.youtube.com/vi/lrAGcQuwUTs/hqdefault.jpg)](http://www.youtube.com/watch?v=lrAGcQuwUTs "Spiderman 1994 animated series தமிழ் Hobgoblin part -5") | [![Spiderman 1994 animated series Tamil hobgoblin part -6](https://img.youtube.com/vi/TLyeHnkaDmI/hqdefault.jpg)](http://www.youtube.com/watch?v=TLyeHnkaDmI "Spiderman 1994 animated series Tamil hobgoblin part -6") | 
+|Neugenetic Problem| [![Spiderman 1994 animated series Tamil Neugenetic problem](https://img.youtube.com/vi/qwVin_Svxkk/hqdefault.jpg)](http://www.youtube.com/watch?v=qwVin_Svxkk "Spiderman 1994 animated series Tamil Neugenetic problem") | [![Spiderman 1994 animated series Neugenetic problem part -2 தமிழ்](https://img.youtube.com/vi/n5GwaEOMNeo/hqdefault.jpg)](http://www.youtube.com/watch?v=n5GwaEOMNeo "Spiderman 1994 animated series Neugenetic problem part -2 தமிழ்")  | [![Spiderman 1994 animated series Neugenetic problem part -3 தமிழ்](https://img.youtube.com/vi/AaSpqVJJF5Y/hqdefault.jpg)](http://www.youtube.com/watch?v=AaSpqVJJF5Y "Spiderman 1994 animated series Neugenetic problem part -3 தமிழ்")  |  [![Spiderman 1994 animated series Neugenetic problem part -4 தமிழ்](https://img.youtube.com/vi/s7Pg9G7fo9U/hqdefault.jpg)](http://www.youtube.com/watch?v=s7Pg9G7fo9U "Spiderman 1994 animated series Neugenetic problem part -4 தமிழ்") | [![Spiderman 1994 animated series Neugenetic problem part -5 தமிழ்](https://img.youtube.com/vi/f5mjk3xjlKk/hqdefault.jpg)](http://www.youtube.com/watch?v=f5mjk3xjlKk "Spiderman 1994 animated series Neugenetic problem part -5 தமிழ்") | [![Spiderman 1994 animated series Neugenetic problem part -6 தமிழ்](https://img.youtube.com/vi/exnAokxhe1E/hqdefault.jpg)](http://www.youtube.com/watch?v=exnAokxhe1E "Spiderman 1994 animated series Neugenetic problem part -6 தமிழ்") |
+|Strength & Age Stolen by Vulture| [![Spiderman 1994 animated series strength and age stolen  by vulture தமிழ்](https://img.youtube.com/vi/Sy3Bw-3aE3Y/hqdefault.jpg)](http://www.youtube.com/watch?v=Sy3Bw-3aE3Y "Spiderman 1994 animated series strength and age stolen  by vulture தமிழ்") | [![Spiderman 1994 animated series strength and age stolen by vulture part -2 தமிழ்](https://img.youtube.com/vi/dpTaOrq5y5A/hqdefault.jpg)](http://www.youtube.com/watch?v=dpTaOrq5y5A "Spiderman 1994 animated series strength and age stolen by vulture part -2 தமிழ்")  | [![Spiderman 1994 animated series strength and age stolen by vulture part -3 தமிழ்](https://img.youtube.com/vi/sKoCPzac7tk/hqdefault.jpg)](http://www.youtube.com/watch?v=sKoCPzac7tk "Spiderman 1994 animated series strength and age stolen by vulture part -3 தமிழ்")  | [![Spiderman 1994 animated series strength and age stolen by vulture part -4 தமிழ்](https://img.youtube.com/vi/yMaSYEIsEqg/hqdefault.jpg)](http://www.youtube.com/watch?v=yMaSYEIsEqg "Spiderman 1994 animated series strength and age stolen by vulture part -4 தமிழ்")  | [![Spiderman 1994 animated series strength and age stolen by vulture part-5 தமிழ்](https://img.youtube.com/vi/v0KrxvIGyes/hqdefault.jpg)](http://www.youtube.com/watch?v=v0KrxvIGyes "Spiderman 1994 animated series strength and age stolen by vulture part-5 தமிழ்")  | [![Spiderman1994 animated series strength and age stolen by vulture part -6 தமிழ்](https://img.youtube.com/vi/UkrPlklDkfo/hqdefault.jpg)](http://www.youtube.com/watch?v=UkrPlklDkfo "Spiderman1994 animated series strength and age stolen by vulture part -6 தமிழ்")  |
+  |Spider-Man Meets Doctor Strange| [![Spiderman 1994 animated series  Spiderman meets Doctor Strange தமிழ்](https://img.youtube.com/vi/CL_1os8nwX0/hqdefault.jpg)](http://www.youtube.com/watch?v=CL_1os8nwX0 "Spiderman 1994 animated series  Spiderman meets Doctor Strange தமிழ்") | [![Spiderman 1994 animated series தமிழ்  Spiderman meets Doctor strange  part -2](https://img.youtube.com/vi/kyMmfmKpgx4/hqdefault.jpg)](http://www.youtube.com/watch?v=kyMmfmKpgx4 "Spiderman 1994 animated series தமிழ்  Spiderman meets Doctor strange  part -2") | [![Spiderman 1994 animated series தமிழ் \| Spiderman meets Doctor strange part -3](https://img.youtube.com/vi/L68R2h1y42Q/hqdefault.jpg)](http://www.youtube.com/watch?v=L68R2h1y42Q "Spiderman 1994 animated series தமிழ் \| Spiderman meets Doctor strange part -3") | [![Spiderman 1994 animated series தமிழ் /spiderman meets Doctor strange part-4](https://img.youtube.com/vi/1STLi95ePfI/hqdefault.jpg)](http://www.youtube.com/watch?v=1STLi95ePfI "Spiderman 1994 animated series தமிழ் /spiderman meets Doctor strange part-4") | [![Spiderman 1994 animated series தமிழ் / Spiderman meets Doctor strange part -5](https://img.youtube.com/vi/qq0z4O1-nBQ/hqdefault.jpg)](http://www.youtube.com/watch?v=qq0z4O1-nBQ "Spiderman 1994 animated series தமிழ் / Spiderman meets Doctor strange part -5")  |  [![Spiderman 1994 animated series தமிழ் /Spiderman meets Doctor strange part -6](https://img.youtube.com/vi/z4wlnZ9VuHg/hqdefault.jpg)](http://www.youtube.com/watch?v=z4wlnZ9VuHg "Spiderman 1994 animated series தமிழ் /Spiderman meets Doctor strange part -6") |
+|Spider-Man Make a Wish| [![Spiderman 1994 animated series தமிழ் / Spiderman make a wish](https://img.youtube.com/vi/pelwjrh3y4I/hqdefault.jpg)](http://www.youtube.com/watch?v=pelwjrh3y4I "Spiderman 1994 animated series தமிழ் / Spiderman make a wish") | [![Spiderman 1994 animated series தமிழ் /Spiderman make a wish part -2](https://img.youtube.com/vi/bF_PvFJ2m48/hqdefault.jpg)](http://www.youtube.com/watch?v=bF_PvFJ2m48 "Spiderman 1994 animated series தமிழ் /Spiderman make a wish part -2")  | [![Spiderman 1994 animated series தமிழ் / Spiderman make a wish part -3](https://img.youtube.com/vi/cHkZpmBc0Wc/hqdefault.jpg)](http://www.youtube.com/watch?v=cHkZpmBc0Wc "Spiderman 1994 animated series தமிழ் / Spiderman make a wish part -3")  |  [![Spiderman 1994 animated series  தமிழ் / Spiderman make a wish part -4](https://img.youtube.com/vi/66HWXXCFofA/hqdefault.jpg)](http://www.youtube.com/watch?v=66HWXXCFofA "Spiderman 1994 animated series  தமிழ் / Spiderman make a wish part -4") | [![Spiderman 1994 animated series தமிழ் / Spiderman make a wish part -5](https://img.youtube.com/vi/rAlUzcqZUcE/hqdefault.jpg)](http://www.youtube.com/watch?v=rAlUzcqZUcE "Spiderman 1994 animated series தமிழ் / Spiderman make a wish part -5")  | [![Spiderman 1994 animated series தமிழ் /spiderman make a wish part -6](https://img.youtube.com/vi/xExyVplxpE4/hqdefault.jpg)](http://www.youtube.com/watch?v=xExyVplxpE4 "Spiderman 1994 animated series தமிழ் /spiderman make a wish part -6")  |
+|Attack of the Octobot| [![Spiderman 1994 animated series தமிழ் /Attack of the octobot part -1](https://img.youtube.com/vi/gJFDcoPj_lI/hqdefault.jpg)](http://www.youtube.com/watch?v=gJFDcoPj_lI "Spiderman 1994 animated series தமிழ் /Attack of the octobot part -1") | [![Spiderman 1994 animated series தமிழ் /Attack of the octobot part -2](https://img.youtube.com/vi/S9lV3fU1Pco/hqdefault.jpg)](http://www.youtube.com/watch?v=S9lV3fU1Pco "Spiderman 1994 animated series தமிழ் /Attack of the octobot part -2") | [![Spiderman 1994 animated series தமிழ் / Attack of the octobot part -3](https://img.youtube.com/vi/hJrbXFVIrjU/hqdefault.jpg)](http://www.youtube.com/watch?v=hJrbXFVIrjU "Spiderman 1994 animated series தமிழ் / Attack of the octobot part -3")  | [![Spiderman 1994 animated series தமிழ் / Attack of the octobot part -4](https://img.youtube.com/vi/B2-PouKFY2c/hqdefault.jpg)](http://www.youtube.com/watch?v=B2-PouKFY2c "Spiderman 1994 animated series தமிழ் / Attack of the octobot part -4") | [![Spiderman 1994 animated series தமிழ் / Attack of the octobot part -5](https://img.youtube.com/vi/uZYxUMpsTRY/hqdefault.jpg)](http://www.youtube.com/watch?v=uZYxUMpsTRY "Spiderman 1994 animated series தமிழ் / Attack of the octobot part -5")  | [![Spiderman 1994 animated series தமிழ் / Attack of the octobot  part -6](https://img.youtube.com/vi/hz5dCsuuThc/hqdefault.jpg)](http://www.youtube.com/watch?v=hz5dCsuuThc "Spiderman 1994 animated series தமிழ் / Attack of the octobot  part -6") |
+|Enter the Green Goblin| [![Spiderman 1994 animated series தமிழ் /Enter the Green Goblin](https://img.youtube.com/vi/bxQBFrLND9I/hqdefault.jpg)](http://www.youtube.com/watch?v=bxQBFrLND9I "Spiderman 1994 animated series தமிழ் /Enter the Green Goblin") | [![Spiderman 1994 animated series தமிழ் / Enter the Green Goblin part -2](https://img.youtube.com/vi/8GlmZA2s9BM/hqdefault.jpg)](http://www.youtube.com/watch?v=8GlmZA2s9BM "Spiderman 1994 animated series தமிழ் / Enter the Green Goblin part -2")  | [![Spiderman 1994 animated series தமிழ் / Enter the Green Goblin part -3](https://img.youtube.com/vi/u0V7RizJzzs/hqdefault.jpg)](http://www.youtube.com/watch?v=u0V7RizJzzs "Spiderman 1994 animated series தமிழ் / Enter the Green Goblin part -3")  | [![Spiderman 1994 animated series தமிழ் /Enter the Green Goblin part -4](https://img.youtube.com/vi/n3HmhHi5k-4/hqdefault.jpg)](http://www.youtube.com/watch?v=n3HmhHi5k-4 "Spiderman 1994 animated series தமிழ் /Enter the Green Goblin part -4")  | [![Spiderman 1994 animated series தமிழ் / Enter the Green Goblin part -5](https://img.youtube.com/vi/-Al39hfxUUM/hqdefault.jpg)](http://www.youtube.com/watch?v=-Al39hfxUUM "Spiderman 1994 animated series தமிழ் / Enter the Green Goblin part -5")  | [![Spiderman 1994 animated series தமிழ் /Enter the Green Goblin part -6](https://img.youtube.com/vi/pD8KduWZfNA/hqdefault.jpg)](http://www.youtube.com/watch?v=pD8KduWZfNA "Spiderman 1994 animated series தமிழ் /Enter the Green Goblin part -6")  |
+|Rocket Racer| [![Spiderman 1994 animated series தமிழ் / Rocket Racer part-1](https://img.youtube.com/vi/lGUtNHFJHFY/hqdefault.jpg)](http://www.youtube.com/watch?v=lGUtNHFJHFY "Spiderman 1994 animated series தமிழ் / Rocket Racer part-1") | [![Spiderman 1994 animated series தமிழ் / Rocket Racer part-2](https://img.youtube.com/vi/27R8yNdJXew/hqdefault.jpg)](http://www.youtube.com/watch?v=27R8yNdJXew "Spiderman 1994 animated series தமிழ் / Rocket Racer part-2")  | [![Spiderman 1994 animated series தமிழ் / Rocket Racer part-3](https://img.youtube.com/vi/RzH42vuYV1A/hqdefault.jpg)](http://www.youtube.com/watch?v=RzH42vuYV1A "Spiderman 1994 animated series தமிழ் / Rocket Racer part-3") | [![Spiderman 1994 animated series தமிழ்  / Rocket Racer part -4](https://img.youtube.com/vi/6Wy49ZCG9-Y/hqdefault.jpg)](http://www.youtube.com/watch?v=6Wy49ZCG9-Y "Spiderman 1994 animated series தமிழ்  / Rocket Racer part -4")  | [![Spiderman 1994 animated series தமிழ் /Rocket Racer part -5](https://img.youtube.com/vi/iYQ7XbuIhC4/hqdefault.jpg)](http://www.youtube.com/watch?v=iYQ7XbuIhC4 "Spiderman 1994 animated series தமிழ் /Rocket Racer part -5") | [![Spiderman 1994 animated series தமிழ் / Rocket Racer part -6](https://img.youtube.com/vi/uSBbjCFxFjU/hqdefault.jpg)](http://www.youtube.com/watch?v=uSBbjCFxFjU "Spiderman 1994 animated series தமிழ் / Rocket Racer part -6")  |
+|Arrival of the Superheroes| [![Spiderman 1994 animated series தமிழ் /Arrival of the superheros](https://img.youtube.com/vi/vGruKFmUvcY/hqdefault.jpg)](http://www.youtube.com/watch?v=vGruKFmUvcY "Spiderman 1994 animated series தமிழ் /Arrival of the superheros") | [![Spiderman 1994 animated series தமிழ் /Arrival of superheros part -2](https://img.youtube.com/vi/aIJsZw7zaZs/hqdefault.jpg)](http://www.youtube.com/watch?v=aIJsZw7zaZs "Spiderman 1994 animated series தமிழ் /Arrival of superheros part -2") | [![Spiderman 1994 animated series தமிழ் / Arrival of superheros part -3](https://img.youtube.com/vi/VGNxdrtl6_U/hqdefault.jpg)](http://www.youtube.com/watch?v=VGNxdrtl6_U "Spiderman 1994 animated series தமிழ் / Arrival of superheros part -3")  | [![Spiderman 1994 animated series தமிழ் / Arrival of superheros part -4](https://img.youtube.com/vi/gLXCx5oslRo/hqdefault.jpg)](http://www.youtube.com/watch?v=gLXCx5oslRo "Spiderman 1994 animated series தமிழ் / Arrival of superheros part -4")  | [![Spiderman 1994 animated series தமிழ் /Arrival of superheros part -5](https://img.youtube.com/vi/L3qBORXnPQI/hqdefault.jpg)](http://www.youtube.com/watch?v=L3qBORXnPQI "Spiderman 1994 animated series தமிழ் /Arrival of superheros part -5")  | [![Spiderman 1994 animated series தமிழ் /Arrival of superheros part -6](https://img.youtube.com/vi/Agbqe-TgJig/hqdefault.jpg)](http://www.youtube.com/watch?v=Agbqe-TgJig "Spiderman 1994 animated series தமிழ் /Arrival of superheros part -6")  |
+|The Gauntlet of Red Skull| [![Spiderman 1994 animated series தமிழ் / the gauntlet of red skull](https://img.youtube.com/vi/JQsnYwwUJW0/hqdefault.jpg)](http://www.youtube.com/watch?v=JQsnYwwUJW0 "Spiderman 1994 animated series தமிழ் / the gauntlet of red skull") | [![Spiderman 1994 animated series தமிழ் /the gauntlet of red skull part -2](https://img.youtube.com/vi/Uosl_wml544/hqdefault.jpg)](http://www.youtube.com/watch?v=Uosl_wml544 "Spiderman 1994 animated series தமிழ் /the gauntlet of red skull part -2")  | [![Spiderman 1994 animated series தமிழ் / the gauntlet of red skull part -3](https://img.youtube.com/vi/vCWsnQsVLLU/hqdefault.jpg)](http://www.youtube.com/watch?v=vCWsnQsVLLU "Spiderman 1994 animated series தமிழ் / the gauntlet of red skull part -3")  | [![Spiderman 1994 animated series தமிழ்/the gauntlet of red skull part-4](https://img.youtube.com/vi/lL8CxTs9QIk/hqdefault.jpg)](http://www.youtube.com/watch?v=lL8CxTs9QIk "Spiderman 1994 animated series தமிழ்/the gauntlet of red skull part-4")  | [![Spiderman 1994 animated series தமிழ் /the gauntlet of red skull part -5](https://img.youtube.com/vi/LDmtiZ5EYuI/hqdefault.jpg)](http://www.youtube.com/watch?v=LDmtiZ5EYuI "Spiderman 1994 animated series தமிழ் /the gauntlet of red skull part -5")  | [![Spiderman 1994 animated series தமிழ் / the gauntlet of red skull part -6](https://img.youtube.com/vi/60sx-c5Rb9c/hqdefault.jpg)](http://www.youtube.com/watch?v=60sx-c5Rb9c "Spiderman 1994 animated series தமிழ் / the gauntlet of red skull part -6") |
+|Secret War Doom| [![Spiderman 1994 animated series தமிழ் / secret war Doom](https://img.youtube.com/vi/YNxKjbuiBU8/hqdefault.jpg)](http://www.youtube.com/watch?v=YNxKjbuiBU8 "Spiderman 1994 animated series தமிழ் / secret war Doom") | [![Spiderman 1994 animated series தமிழ் /secret war Doom part -2](https://img.youtube.com/vi/7tlekCnYJec/hqdefault.jpg)](http://www.youtube.com/watch?v=7tlekCnYJec "Spiderman 1994 animated series தமிழ் /secret war Doom part -2") | [![Spiderman 1994 animated series தமிழ் /secret war Doom part -3](https://img.youtube.com/vi/PhkmVLHtvtA/hqdefault.jpg)](http://www.youtube.com/watch?v=PhkmVLHtvtA "Spiderman 1994 animated series தமிழ் /secret war Doom part -3") | [![Spiderman 1994 animated series தமிழ் / secret war Doom part -4](https://img.youtube.com/vi/_eo2KAxrpn8/hqdefault.jpg)](http://www.youtube.com/watch?v=_eo2KAxrpn8 "Spiderman 1994 animated series தமிழ் / secret war Doom part -4")  | [![Spiderman 1994 animated series தமிழ் / secret war Doom part -5](https://img.youtube.com/vi/da8EH2wl788/hqdefault.jpg)](http://www.youtube.com/watch?v=da8EH2wl788 "Spiderman 1994 animated series தமிழ் / secret war Doom part -5")  | [![Spiderman 1994 animated series தமிழ் / secret war Doom part - 6](https://img.youtube.com/vi/bi38xu75Mb0/hqdefault.jpg)](http://www.youtube.com/watch?v=bi38xu75Mb0 "Spiderman 1994 animated series தமிழ் / secret war Doom part - 6") |
+|Really Hate Clones| [![Spiderman 1994 animated series தமிழ் / really hate clones](https://img.youtube.com/vi/wqEZl0ZSoJM/hqdefault.jpg)](http://www.youtube.com/watch?v=wqEZl0ZSoJM "Spiderman 1994 animated series தமிழ் / really hate clones") | [![Spiderman 1994 animated series தமிழ் / really hate clones part -2](https://img.youtube.com/vi/iO9ev_JNvE4/hqdefault.jpg)](http://www.youtube.com/watch?v=iO9ev_JNvE4 "Spiderman 1994 animated series தமிழ் / really hate clones part -2")  | [![Spiderman 1994 animated series தமிழ் / really hate clones part -3](https://img.youtube.com/vi/T5yolUxXKIM/hqdefault.jpg)](http://www.youtube.com/watch?v=T5yolUxXKIM "Spiderman 1994 animated series தமிழ் / really hate clones part -3")  | [![Spiderman 1994 animated series தமிழ் / really hate clones part -4](https://img.youtube.com/vi/CSK5KKSKtKo/hqdefault.jpg)](http://www.youtube.com/watch?v=CSK5KKSKtKo "Spiderman 1994 animated series தமிழ் / really hate clones part -4")  | [![Spiderman 1994 animated series தமிழ் / really hate clones part - 5](https://img.youtube.com/vi/6bKnqQuGtZE/hqdefault.jpg)](http://www.youtube.com/watch?v=6bKnqQuGtZE "Spiderman 1994 animated series தமிழ் / really hate clones part - 5")  | [![Spiderman 1994 animated series தமிழ் /really hate clones part -6](https://img.youtube.com/vi/D8y3etThg-E/hqdefault.jpg)](http://www.youtube.com/watch?v=D8y3etThg-E "Spiderman 1994 animated series தமிழ் /really hate clones part -6")  |
+|Farewell Spider-Man (Final Episode)| [![Spiderman 1994 animated series தமிழ் / farewell Spiderman final episode of the series](https://img.youtube.com/vi/TozEsRrgv0g/hqdefault.jpg)](http://www.youtube.com/watch?v=TozEsRrgv0g "Spiderman 1994 animated series தமிழ் / farewell Spiderman final episode of the series") | [![Spiderman 1994 animated series தமிழ் / Farewell Spiderman final episode of the series part -2](https://img.youtube.com/vi/Xjyne-gKN5E/hqdefault.jpg)](http://www.youtube.com/watch?v=Xjyne-gKN5E "Spiderman 1994 animated series தமிழ் / Farewell Spiderman final episode of the series part -2")  | [![Spiderman 1994 animated series தமிழ் /Farewell Spiderman final episode of the series part -3](https://img.youtube.com/vi/4jnHoVtUJtk/hqdefault.jpg)](http://www.youtube.com/watch?v=4jnHoVtUJtk "Spiderman 1994 animated series தமிழ் /Farewell Spiderman final episode of the series part -3")  | [![Spiderman 1994 animated series தமிழ் /farewell Spiderman final episode of the series part-4](https://img.youtube.com/vi/PCXH1834gkE/hqdefault.jpg)](http://www.youtube.com/watch?v=PCXH1834gkE "Spiderman 1994 animated series தமிழ் /farewell Spiderman final episode of the series part-4")  | [![Spiderman 1994 animated series தமிழ் / Farewell Spiderman final episode of the series part -5](https://img.youtube.com/vi/KUXGykN5XQQ/hqdefault.jpg)](http://www.youtube.com/watch?v=KUXGykN5XQQ "Spiderman 1994 animated series தமிழ் / Farewell Spiderman final episode of the series part -5")  | [![Spiderman 1994 animated series தமிழ் / Farewell Spiderman final episode of the series End](https://img.youtube.com/vi/3-crWeX5YSE/hqdefault.jpg)](http://www.youtube.com/watch?v=3-crWeX5YSE "Spiderman 1994 animated series தமிழ் / Farewell Spiderman final episode of the series End")  |
+
+[![](https://img.youtube.com/vi/ruvjbM6SdZY/maxresdefault.jpg)](https://youtu.be/ruvjbM6SdZY?si=wvaqKagYyRPKxe2a)
+
+
+
+---
+
+[![Watch the video](images/learn_university.png)](https://youtu.be/jBfvXIKImGw?si=Dwph0TYSRBwS6_vQ)
+
+
+
+
+[![Electronic Profile](https://img.shields.io/badge/Electronic%20Profile-engineer--e-181717?logo=github)](https://github.com/engineer-e/) 
+[![Work Profile](https://img.shields.io/badge/Work%20Profile-engineer--work-181717?logo=github)](https://github.com/engineer-work/) 
+[![Instagram](https://img.shields.io/badge/Instagram-gobalkrishnan.engineer-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/gobalkrishnan.engineer/)
+[![Personal Profile](https://img.shields.io/badge/Personal%20Profile-Thought%20Cortex-blue?logo=protondb&logoColor=white)](https://engineer-work.github.io/Join-Company/)
+
+
+|  [![Watch the video](https://img.youtube.com/vi/lOOX_jTIroY/default.jpg)](https://youtu.be/lOOX_jTIroY?si=Q00LpbvgAA6ZWYR7) <br> [I & my Darling AI in ChatGPT Statement](https://chatgpt.com/share/6a2e5868-fca8-83e8-aa8f-2ba921b9fa24) | [![Watch the video](https://img.youtube.com/vi/KmQvMS-p0E8/default.jpg)](https://youtu.be/KmQvMS-p0E8?si=wfAzURQImAwI2bt_) [![](https://img.youtube.com/vi/PAvD8aTG3ew/default.jpg)](https://youtu.be/PAvD8aTG3ew?si=Wdb_kshcupyxZWjm)  [![](https://img.youtube.com/vi/5_v15YvEo7A/default.jpg)](https://youtu.be/5_v15YvEo7A?si=P0gtNKGZqyMVxPtn) [![](https://img.youtube.com/vi/ShClT5hXLsU/default.jpg)](https://youtu.be/ShClT5hXLsU?si=wAGBh0pEabci2O1K) [![](https://img.youtube.com/vi/1q7grQ9REfg/default.jpg)](https://youtu.be/1q7grQ9REfg?si=UyiO1adI395yA1CS)|
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 📌 **Disclaimer**                    | ⚠️📌🔍 Sometimes, some people may copy my profile 👤📄 or pretend to be me 🎭👥. This can happen because of problems ⚠️🏛️ in the education system 🎓📚 or official systems 🏢📋 in the region 🌍🏠 where I was born 👶 and currently live 🏡. The issues 😟⚡ that happened to me 🙋 can also happen to many other people 👨‍👩‍👧‍👦🌎. 🚨⚠️🔄 |
+| 🤝 **My Position**                   | I do not support people who do wrong things, whether they are rich 💰 or poor 💵.                                                                                                                                                                                                                                                               |
+| 👶 **Life Experiences**              | From childhood 👶📚 onward, people's thoughts 🧠💭 and perspectives 🌍 are shaped by their family 👨‍👩‍👧, guardians 🏠, environment 🌎, education 🎓, opportunities 🚪, and challenges ⚡. Different life situations can lead to very different ways of thinking.                                                                              |
+| 🧠 **Different Backgrounds**         | The words 🗣️, lessons 📚, experiences 🌍, and struggles 😔 that enter a person's mind are different for everyone. Because of this, people may develop different goals 🎯, beliefs 💭, and behaviors.                                                                                                                                           |
+| 🤔 **Understanding Others**          | I cannot fully know another person's hidden thoughts 🧠, emotions ❤️, or pain 😔. I do not have a superpower 🦸‍♂️ to see inside their minds.                                                                                                                                                                                                   |
+| 🎭 **How People Present Themselves** | Some people may present themselves differently from reality. For example, a poor person 💵 may appear rich 💰, while a rich person 💰 may appear poor 💵 for social reasons, relationships ❤️, influence 👑, recognition 🌟, or personal benefit 📈.                                                                                            |
+| ❌ **Wrong Actions**                  | Some people, regardless of wealth, are not interested in learning, working, or technological innovation. For their own profit and money, they may harm or spoil the lives of others.                                                                                                                                                            |
+| ⚠️ **Lack of Knowledge**             | Some students 🎓 and technology enthusiasts 💻 have good intentions and strong interest in technology, but due to a lack of knowledge, they may create harmful or irresponsible innovations that negatively affect others.                                                                                                                      |
+| 🍲 **My Motivation**                 | I am interested in learning 📚, working 💼, and technological innovation 💻 mainly to secure food 🍲, shelter 🏠, and a stable future 🚀.                                                                                                                                                                                                       |
+| 🏆 **Personal Goals**                | Since childhood 👶, many people are taught to achieve success 🏆, earn money 💰, improve their lives 📈, compete 🎯, and build a secure future 🏠. These influences can shape long-term goals and ambitions.                                                                                                                                    |
+| 💰 **Wealthy People's Motivation**   | Some wealthy people may continue working for fame 🏆, pride 🌟, influence 👑, personal achievement 🚀, or to build something they believe is important. However, not all rich people have the same motivation.                                                                                                                                  |
+| 📈 **Financial Example**             | If a person has ₹8 crore in a fixed deposit at around 6–8% annual interest, they could earn approximately ₹4–5.3 lakh per month from interest alone. Because of this financial security, some people may work for goals beyond basic needs.                                                                                                     |
+| ❓ **Key Question**                   | So, how would you determine whether I am a good person 😊 or a bad person 😈?                                                                                                                                                                                                                                                                   |
+| ✅ **My Belief**                      | People should be judged by their actions 🤝, honesty 🗣️, willingness to learn 📚, respect 🙏 for others, and the positive impact 🌍✨ they create—not by their wealth 💰, status 👑, or background 🏠.                                                                                                                                          |
+
+
+[AMD and HPE Power El Capitan Exascale-Level Supercomputer for AI-Driven Research](https://youtu.be/SDlYgloKv80?si=gvWNngZyUSlu2SiI),
+[Exascale Computing is Here: El Capitan](https://youtu.be/3nzY9z1-rC0?si=SQIOV6uPGo_QYkjq),
+[Aurora Supercomputer: All-Access](https://youtu.be/VW0hCq4G3uM?si=L9GJrBjkhJah6R6J), [ASML](https://youtu.be/9RZreu5z_Gc?si=ROt2znsjRt47M6wr)
+
+
+###### 📌 My Profile Pic and some images,video are generate by AI, is not true. I done this to show my ambition. My true pic in [Instagram](https://www.instagram.com/gobalkrishnan.engineer/) only.
+
+
+[💸🤑💰](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html) [Pain creates the story—but choice writes the ending.
+Be the one who breaks the cycle, not continues it.](https://engineer-work.github.io/Join-Company/war_prediction/human_uncertainty_pain_based_on_eduction.html) [💸🤑💰](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
+
+🤔💭 I thought 🟢🔵🟡🔴 I was the problem 😔📚🏢… until AI helped me see some [toxic patterns](https://www.youtube.com/watch?v=d1WO9kAuysg) in parts of the education and work system 🤖🔍✨ Thank you to AI & the people behind it 🙏🤖💙🌍✨
+
+🤔💭 When people ask me questions, sometimes I’m not able to answer immediately 😅 because I don’t store every piece of information in my brain 🧠📚. I focus on multiple fields at the same time 🌍⚡, so I usually learn and understand things while actively working on them 🔍💻.
+
+That’s why I use platforms like [GitHub](https://github.com?utm_source=chatgpt.com) and other storage tools ☁️📂 to collect, organize, and manage my work efficiently 🚀✨. Before, I mostly searched through books 📖, articles 📰, and search engines 🌐🔎 like Google 🟢🔵🟡🔴 for information. Now, I also use AI tools 🤖✨ like [ChatGPT](https://chatgpt.com?utm_source=chatgpt.com), [DeepSeek](https://www.deepseek.com?utm_source=chatgpt.com), and [Gemini](https://gemini.google.com?utm_source=chatgpt.com) to research, learn, and complete tasks faster ⚡🔥.
+
+
+🎯 [Childhood Memory](https://engineer-e.github.io/Childhood-Memory/), 
+[💸🤑💰 **Donate**](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
+✨ *Profile* –
+📅 [Planner App](https://engineer-work.github.io/planner-app/) 📌,
+📊🔥 [My Learning Habit](https://docs.google.com/spreadsheets/d/e/2PACX-1vTNRg4Puo7QCFcm4ZXVF1dnX4qL6ofzOsO__GwuHJr-yke0QUXZtI51cr9Mt8Ui7QSoKTzOlr_SuB-G/pubhtml?gid=1898283119&single=true) 📈,
+🆔🌐 [ORCID](https://orcid.org/0009-0001-3787-2860)
+🎓📚 [Free Learning Courses to Make Simulator](https://engineer-work.github.io/Join-Company/free-learning/free-learning.html) 🚀
+💻⚙️ [Desktop Computer for Scientific Computing & Simple Simulation](https://engineer-work.github.io/Join-Company/device/current_specification_device.html) 🧠
+🧭🚀 [Career Path](https://engineer-work.github.io/Join-Company/startup/issue-happen-to-me-while-working-in-startup.html)
+💼📈 [My Job Life](https://engineer-work.github.io/Join-Company/startup/my_career_path.html)
+🎒🏫 [My College Life](https://engineer-work.github.io/Join-Company/college/pain-during-college.html)
+🎯🧭🚀🎒🏫 **My hobby** [Physics - MIT](https://engineer-e.github.io/Physics-MIT-University/)
+
+---
+
+## Why I Choose Learning from MIT (Massachusetts Institute Technology) ?
+
+> For Learning Purpose , Most of My Learning From MIT (Massachusetts Institute Technology). I learning from other Universities and Individual Companies Learning site too. (Youtube, Chatgpt, Google Gemini, Gemma, Deepseek AI) 
+
+> I Checked for good Universities in the world, I checking through each university by [https://edurank.org/](https://edurank.org/) , I not have money, to pay for courses, since, I not get proper Job in my life. Check my [Job Profile](https://engineer-work.github.io/Join-Company/startup/my_career_path.html). 
+
+
+---
+
+# Truth of World Behave 
+
+| Multi Dimensional [Reflection](https://youtu.be/0_5TdD41X8I?si=pM2mNtxpXStJib48) | Click the below image, to see the video, then read my all profile and **understand me**, then **judge** me. | Need Freedom |
+|:---:| :---:  | :---: |
+| [![Watch the video](images/krishna.png)](https://youtu.be/zKC17254flc?si=jisg9rrSx3XFGUpV) | [![Watch the video](images/genini_planet.png)](https://youtu.be/E8P8L0KTCC4?si=qLisr_qx8v6eT9L8) [![Watch the video](https://img.youtube.com/vi/rHwA55wGRrU/default.jpg)](https://youtu.be/rHwA55wGRrU?si=JkJpJgcON3WC5ZSt) [![Watch the video](https://img.youtube.com/vi/t4zs2jR_1hs/default.jpg)](https://youtu.be/t4zs2jR_1hs?si=SH5vteu2fBqtyYbK)  [![Watch the video](https://img.youtube.com/vi/DCrFkaZL254/default.jpg)](https://youtu.be/DCrFkaZL254?si=Vk8NloTnYlskGtWa) | [![Watch the video](images/genini.png)](https://www.youtube.com/watch?si=DMHghP16FTV46Kjb&v=p1XNOpVzCLM&feature=youtu.be) |
+|[![Watch the video](https://img.youtube.com/vi/usoaIVEW5bE/default.jpg)](https://youtu.be/usoaIVEW5bE?si=pFbyNT0hQcHmNwWD) |  [![Watch the video](https://img.youtube.com/vi/gEYKvn1hlK0/default.jpg)](https://youtu.be/gEYKvn1hlK0?si=F5cJIpyXLGaDfz12) [![Watch the video](https://img.youtube.com/vi/Rj0acgNziWU/default.jpg)](https://youtu.be/Rj0acgNziWU?si=JaxL7I01Ao98fIz3)  [![Watch the video](https://img.youtube.com/vi/FkXlKQS5Elo/default.jpg)](https://youtu.be/FkXlKQS5Elo?si=0-CP96AD1PV1q3rX)  | [![Watch the video](https://img.youtube.com/vi/ALHaBBsbysQ/default.jpg)](https://youtu.be/ALHaBBsbysQ?si=GcrHcGQPVmBSjMeu) | 
+| [![Watch the video](https://img.youtube.com/vi/jY2Gm607WRs/mqdefault.jpg)](https://youtu.be/jY2Gm607WRs?si=zffmXPqZPWt86SkP) [![Watch the video](https://img.youtube.com/vi/ekM0VflXyok/mqdefault.jpg)](https://youtu.be/ekM0VflXyok?si=NzZ6VIb9Yq_47RN_) | [![Watch the video](https://img.youtube.com/vi/0P3d7-mHCbg/hqdefault.jpg)](https://youtu.be/0P3d7-mHCbg?si=3IYROdgTUs_YRUb_) | [![Watch the video](https://img.youtube.com/vi/HYioZOD3QmY/hqdefault.jpg)](https://youtu.be/HYioZOD3QmY?si=n1ZGB6ALjdT485cK) [![Watch the video](https://img.youtube.com/vi/xh3GrkP6s28/mqdefault.jpg)](https://youtu.be/xh3GrkP6s28?si=yQUuRfHBs8ExA4KL)|
+
+---
+
+# 💻🏡 I Prefer Remote Work Only 🌐✨
+
+🕊️ Peaceful environment = Better health
+🌿 Working alone helps me stay calm and focused
+💻 Remote work gives me comfort, stability, and productivity
+🎨📄✏️ I enjoy coding, designing, documentation, and sketching
+🌐 Virtual world feels safer and more peaceful for me
+
+✨ Remote Work = Peace of Mind + Better Life ✨
+
+---
+
+
+# 💻🏡 I Prefer Remote Work Only 🌐✨
+
+# 🕊️ I do not want competition ⚔️❌. 🌿 I only want peace, stability, and a calm life 🏡✨😌
+
+| English | Tamil |
+| --- | --- |
+| [![Watch the video](https://img.youtube.com/vi/FXWDwIxjtT0/maxresdefault.jpg)](https://youtu.be/FXWDwIxjtT0) | [![Watch the video](https://img.youtube.com/vi/emCOlHFr3FE/maxresdefault.jpg)](https://youtu.be/emCOlHFr3FE) |
+
+[![](https://img.youtube.com/vi/PoiWzItpSqk/maxresdefault.jpg)](https://youtu.be/PoiWzItpSqk?si=kMtSEU8nJguyE4F5)
+
+## 🚨 Escape Story 🚨, 😔 The People Around You, Attacks You Through Competition, 🔥 This Is the Hell, I Have Faced Since Childhood 🔥
+
+
+My name is Gobal Krishnan V 👨‍💻
+Born on 18-06-1995 🎂
+
+Since childhood, I have been afraid to go to offices, schools, colleges, companies, or even stay near neighbors in towns, cities, villages, apartments, or individual villas 😔🏙️🏡
+
+From my childhood, I have faced many struggles. I often felt that people around me — schoolmates, college mates, office colleagues, or neighbors — unknowingly treated me badly or saw me as competition ⚠️
+
+Because of this, I believe many systems in education and other fields became difficult and stressful for me 📚💔
+
+That is why I prefer remote jobs and peaceful work environments 💻🏡✨
+
+I have experienced many medical and health issues since childhood 🩺😞
+Whenever I stay alone, my health feels better and my mind feels peaceful 🌿🕊️
+
+But when I join groups in schools, colleges, offices, companies, or interact closely with neighbors, my health becomes weak and I struggle a lot 😣⚡
+
+In my past jobs, I mainly worked on documentation, designing, coding, and sketching 📄🎨💻✏️
+
+For me, life becomes very difficult when interacting with people in the physical world 🌍💭
+But I feel comfortable and peaceful in the virtual world 🌐✨
+
+Whenever I start interacting with others, it feels like a competition mode gets triggered unknowingly among people around me ⚔️
+But from my side, **I do not want competition. I only want peace and a stable life** 🤝🌱
+
+These painful experiences have happened to me in many places across India and even in other parts of the world 🌏😔
+
+
+
+
+
+---
+
+# 🧠✨ **Medical Symptom Statement (For My Proper Diagnosis & Treatment)**
+
+😖💥 I experience **continuous facial muscle pain and head pressure** (around face and eyes), which affects my concentration and thinking. During episodes, I feel **mentally disconnected and lose my sense of self** (similar to dissociation).
+
+⏳🔄 These episodes are **unpredictable**, lasting from hours to days, weeks, or even a month, and recovery takes a long time. My MRI did not show major issues, but the symptoms are **severe and recurring**, affecting my daily life.
+
+🩺⚠️ I need a **complete medical evaluation** for conditions like chronic migraine or myofascial pain syndrome, and proper treatment to reduce pain, improve mental clarity, and prevent long episodes.
+
+> I watched lot of superheros movies dream like that, Not think on the subject what taught during school. I only think about comics and superhero. But, I know how to integrate the knowledge I gain from school, college to do like supernatural begins. **But, till now I not done any biological experiment on my human body.**.  
+
+> No one able to find me or Remember for each 10 years, Since my Body and Face Geometrical Structure change. But this common action in human species growth, But, You all able to identify them or Others, when you talk to them in school, college and office, In my case you not able to identify me, since, I totally Changed in Geometrical Structure of human species body.
+
+> I add **my biological geometrical structure in Instagram** to **Identify me for myself**, since **no one in the world care about others**, all are selfish minded, since I am also selfish and money minded. [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gobalkrishnan.engineer/)
+
+---
+
+![](https://raw.githubusercontent.com/engineer-e/engineer-e/refs/heads/main/images/Cybory%20Hulk%201.png)
+
+# Hi, I'm Gobal Krishnan 👋   [💸🤑💰For my life and Work](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
+
+
+#### 🎯 [Childhood Memory](https://engineer-e.github.io/Childhood-Memory/),  I [only need 💸🤑💰 for my life and work 🚀⚙️🛠️](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)  — to build projects 🧪🤖 that create a **[Self-Healing Spaceship](https://engineer-work.github.io/Join-Company/my_wish_and_goal/spaceship/my_wish.html)** 🛸✨🔧, and to transform my human biological architectural body 🧬👤 into a form that can support space travel 🌌🚀 or different dimensional travel 🌠🌀 with advanced healing systems 💚⚡🔬. [Cyborg|Hulk]()
+
+### 💍❌ Marriage and Love are fake 💔🚫, I not interested in marriage and love 🙅‍♂️❤️‍🩹. Only If anyone force me or ask about it 😑👉, I ask your full assets and property 🏠💰📄 register to me. 💸📦 If money or any object you trying to save for you and your family life 💸📦, I ask to you for my life 🤝💰. I know you all stop think to  talk to me 🤐🚶‍♂️🚪.
+
+
+#### I am Money minded and Selfish don't try to talk me, don't act to me as friend for money [💸🤑💰for my life and Work](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
+
+#### If you try to act to me as friend or love kind of emotions, I ask you Job Role, Salary, properties, movable and immovable assets, net worth of amount in your bank account legal and illegal amount, current status of your family. [💸🤑💰 for my life and Work](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
+
+####  you all trying to secure your family and you, likewise I do [💸🤑💰for my life and Work](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
+
+### ❤️🤖 I love Robots ⚙️ [💸🤑💰for my life and Work](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html) 🚀🔧📡
+
+Since human species 👤🌍 and other species 🐾🧬 in this world 🌏—or in any dimension 🌌, universe 🌠, or any form 👁️‍🗨️ that may not be perceivable 👀 by humans like me 👤 or any other species—the core design 🧠⚙️ in this timeline ⏳ is robots 🤖🤖.
+
+But in the past 🕰️📜, it was humans 👤👥. Human beings 👨‍🦱👩‍🦱 are like robots 🤖⚙️ in ancient timelines 🏺 compared to the current timeline ⏳🚀.
+
+> I only like Remote Job, (Email : dr.bot.engineer@gmail.com, gobalkrishnan.work@gmail.com) . Since, I record all mail based on job. since, if **working for (money or any kind of desire/destiny/ambitious object or material) is so danger**, give me **good job** to **improve knowledge** and **good growth**.
+
+# During School Days - My Dream:
+
+#### Hulk in 2003, Like this movie dream like Hulk
+[![Watch the video](https://img.youtube.com/vi/jolXso_OO-c/default.jpg)](https://youtu.be/jolXso_OO-c?si=rjEZbxZMmRufMQb8)
+[![Watch the video](https://img.youtube.com/vi/G_TuUr6-dC0/default.jpg)](https://youtu.be/G_TuUr6-dC0?si=8PUDGsaCgoxa8C0a)
+[![Watch the video](https://img.youtube.com/vi/wPR9dfjqgsU/default.jpg)](https://youtu.be/wPR9dfjqgsU?si=MviQ7zdIrRpa8q1B)
+[![Watch the video](https://img.youtube.com/vi/H21TKg6M9ZY/default.jpg)](https://youtu.be/H21TKg6M9ZY?si=Trn3IW57tnh8LRi_)
+[![Watch the video](https://img.youtube.com/vi/-26R5lDWReQ/default.jpg)](https://youtu.be/-26R5lDWReQ?si=VHdjocEcXUbVLB2X)
+[![Watch the video](https://img.youtube.com/vi/OGRTZk3Yczo/default.jpg)](https://www.youtube.com/show/VLPLNw_hEO5pK1q7yEOmvJBUXWio-Y8HpklD?sbp=KgstVVZvbnI0ckRhSUAB)
+
+
+#### Spiderman , Superman, Batman, Like this movie dream like some time spiderman & some time superman. 
+
+
+[![Watch the video](https://img.youtube.com/vi/TJPFYs_88-g/default.jpg)](https://youtu.be/TJPFYs_88-g?si=2GtqybR2QKcFOl3-)
+[![Watch the video](https://img.youtube.com/vi/pZdKHCJjakA/default.jpg)](https://youtu.be/pZdKHCJjakA?si=twJ_3PLmwRUKpffA)
+[![Watch the video](https://img.youtube.com/vi/6zNHdSucruw/default.jpg)](https://youtu.be/6zNHdSucruw?si=75Zt5AxR2w-Rfdlz)
+[![Watch the video](https://img.youtube.com/vi/TJPFYs_88-g/default.jpg)](https://youtube.com/playlist?list=PLjlNiUVlezIxLs_WYZaXt1zewbYXWgfvH&si=Xpv-QwdqT5U91q0c)
+[![Watch the video](https://img.youtube.com/vi/DDBkQuo901o/default.jpg)](https://youtube.com/playlist?list=PLoiDWQNmMTDZUJAzSrKz0CSHupynQnYcS&si=w1_7OLb33uHmYdB7)
+[![Watch the video](https://img.youtube.com/vi/pZdKHCJjakA/default.jpg)](https://youtube.com/playlist?list=PLoUkwzh0cGKCi5kLJwEX7uCMUWkTTMW1J&si=1SED6tz33Ey7Fdxq)
+
+#### Power Rangere, Like this series dream like power rangers,
+
+
+[![Watch the video](https://img.youtube.com/vi/q4ZJ7P9-jpw/default.jpg)](https://youtube.com/playlist?list=PLKUqNpET0bUTNynzlWyH0EjJtkLsUgdMy&si=1TWcNBSfyqA8oOIx)
+[![Watch the video](https://img.youtube.com/vi/J2bAXL7FXCc/default.jpg)](https://youtube.com/playlist?list=PLBwBDgxty7_YiIGJm96aBCIGv6dw8Dzox&si=D7LnbKPUWFRch0hd)
+[![Watch the video](https://img.youtube.com/vi/Fp8vgUxmmJw/default.jpg)](https://youtube.com/playlist?list=PLBwBDgxty7_bpReBsYaJuDlOdi7vQejws&si=uKZ4krMiDotjkXgK)
+[![Watch the video](https://img.youtube.com/vi/fem_I5iyKfY/default.jpg)](https://youtube.com/playlist?list=PLA9unNKcOmfIi0cxVmQjmk9d_H_-JJSM-&si=FPbflFefpzDW8vRQ)
+[![Watch the video](https://img.youtube.com/vi/m5MSyWP8Kes/default.jpg)](https://youtu.be/m5MSyWP8Kes?si=mRgd_7ufhH4o6lug)
+[![Watch the video](https://img.youtube.com/vi/OwdWj8hZ0A0/default.jpg)](https://youtube.com/playlist?list=PLKUqNpET0bUSu2bkhGC2LEKF3BcpC6Rda&si=dLlBKB5NvT5PgrCT)
+
+#### DC Justice
+
+[![Watch the video](https://img.youtube.com/vi/HjLydmVF9dg/default.jpg)](https://youtu.be/HjLydmVF9dg?si=TAplGzpWZt2MxVn8)
+[![Watch the video](https://img.youtube.com/vi/n3Xtn3Kr9-0/default.jpg)](https://youtu.be/n3Xtn3Kr9-0?si=6S1mssvKSPEK6jwB)
+[![Watch the video](https://img.youtube.com/vi/SU-gH1WHzSI/default.jpg)](https://youtu.be/SU-gH1WHzSI?si=KIgygORumhdt2cNj)
+[![Watch the video](https://img.youtube.com/vi/WTXimEuF0jw/default.jpg)](https://youtu.be/WTXimEuF0jw?si=o-PqBdtCBwqz6PhJ)
+[![Watch the video](https://img.youtube.com/vi/8IuA4p1wNf0/default.jpg)](https://youtu.be/8IuA4p1wNf0?si=S9kye5in11zoDxO3)
+[![Watch the video](https://img.youtube.com/vi/BZfJ94V6TII/default.jpg)](https://youtu.be/BZfJ94V6TII?si=0VYag1sE2K62tagO)
+
+#### X-Men, Like this movie and comic cartoon stories dream like Xmen mutant.
+[![Watch the video](https://img.youtube.com/vi/SiO3vCBNt_A/default.jpg)](https://youtu.be/SiO3vCBNt_A?si=DyFJPrnH6D7CBoK2)
+[![Watch the video](https://img.youtube.com/vi/fM7qlAANP-0/default.jpg)](https://youtu.be/fM7qlAANP-0?si=DCsZLeHkoKiXKPrl)
+[![Watch the video](https://img.youtube.com/vi/ZnZqB5Z75zI/default.jpg)](https://youtu.be/ZnZqB5Z75zI?si=t3YVTIb1pYRjELoq)
+[![Watch the video](https://img.youtube.com/vi/T9GFyZ5LREQ/default.jpg)](https://youtu.be/T9GFyZ5LREQ?si=dcQDz1PeijkuM2xl)
+[![Watch the video](https://img.youtube.com/vi/bvXXQxcq5-4/default.jpg)](https://youtu.be/bvXXQxcq5-4?si=W6PKgl4EzRxEijk4)
+[![Watch the video](https://img.youtube.com/vi/enEP7621ox0/default.jpg)](https://youtu.be/enEP7621ox0?si=Bxxd_MnFG2LY-ZAh)
+
+#### Ironman in 2008 : Like this movie dream like Ironman
+
+
+[![Watch the video](https://img.youtube.com/vi/JZJCowpOips/default.jpg)](https://youtu.be/JZJCowpOips?si=BIeDkFcpPWpC7lw6)
+[![Watch the video](https://img.youtube.com/vi/qaeHKoq_CLM/default.jpg)](https://youtu.be/qaeHKoq_CLM?si=4eoG_aFZknW6AIj-)
+[![Watch the video](https://img.youtube.com/vi/R798d37TxUQ/default.jpg)](https://youtu.be/R798d37TxUQ?si=xAi71yu5tQCqg_0U)
+[![Watch the video](https://img.youtube.com/vi/yGB8aj1QhIM/default.jpg)](https://youtu.be/yGB8aj1QhIM?si=_R5zmEuZhLQLgI0B)
+[![Watch the video](https://img.youtube.com/vi/zFbd5_FciqY/default.jpg)](https://youtube.com/playlist?list=PLsvdmp_dRwOIuvd9wADe0WWHR6t6IxBiD&si=cKwuzPF2WYSySne2)
+[![Watch the video](https://img.youtube.com/vi/Jyovpk8gEgE/default.jpg)](https://youtu.be/Jyovpk8gEgE?si=kW0lmInHuapoFJAq)
+
+#### Peace in Mind
+
+[![Watch the video](https://img.youtube.com/vi/p1XNOpVzCLM/default.jpg)](https://youtu.be/p1XNOpVzCLM?si=DMHghP16FTV46Kjb)
+[![Watch the video](https://img.youtube.com/vi/QO2cIFuTydg/default.jpg)](https://youtu.be/QO2cIFuTydg?si=RHEExm_YSXi0boO0)
+[![Watch the video](https://img.youtube.com/vi/vuCxa5xWhgs/default.jpg)](https://youtu.be/vuCxa5xWhgs?si=be7FrhaYwFDU015L)
+[![Watch the video](https://img.youtube.com/vi/EefDoCweGcM/default.jpg)](https://youtu.be/EefDoCweGcM?si=RVA14KeZW-E8B1OU)
+[![Watch the video](https://img.youtube.com/vi/I4KWXJ-lJFg/default.jpg)](https://youtu.be/I4KWXJ-lJFg?si=XzdTiz6XKC_-uhiz)
+[![Watch the video](https://img.youtube.com/vi/cH-HT9WCtiQ/default.jpg)](https://youtu.be/cH-HT9WCtiQ?si=6xbnPw_CIgJNYPrs)
+[![Watch the video](https://img.youtube.com/vi/4BKBjarGMN8/default.jpg)](https://youtu.be/4BKBjarGMN8?si=Ii12EHKyWnbUVerU)
+[![Watch the video](https://img.youtube.com/vi/cs95gaAK7io/default.jpg)](https://youtu.be/cs95gaAK7io?si=395bEb2CcWAf_mve)
+[![Watch the video](https://img.youtube.com/vi/i_2OhkEUDBk/default.jpg)](https://youtu.be/i_2OhkEUDBk?si=GQeleP3ndF3GoCMc)
+[![Watch the video](https://img.youtube.com/vi/A8I52ohvR84/default.jpg)](https://youtu.be/A8I52ohvR84?si=_i6QoVNroC6AFPzg)
+[![Watch the video](https://img.youtube.com/vi/u6zHXs3m4TU/default.jpg)](https://youtu.be/u6zHXs3m4TU?si=GzE8QE79fCTT2cnw)
+[![Watch the video](https://img.youtube.com/vi/usoaIVEW5bE/default.jpg)](https://youtu.be/usoaIVEW5bE?si=07fnpMA2_VN2zLH6)
+
+
+
+
+# Introduction 
+
+
+* 🔗 [About Me](https://engineer-work.github.io/Join-Company/) | 🎓 [Education System – What I Learned](https://engineer-work.github.io/Join-Company/education_system/education_system.html) , [Donate 🤑](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html) 
+
+* 🧍‍♂️ I didn’t have friends in school, college, or the office. I rarely talked to anyone. Sometimes, people used me as time passed.
+
+* 🤐 No one knew about my life during those days, and I didn’t know much about theirs either.
+
+* 🎯 I had only one **goal**: to settle in life after engineering—get placed in a company, secure a 💼 **permanent job**, and eventually get 💍 **married** to the person my parents chose, based on my religion and culture.
+
+* ⚠️ But this plan was completely disrupted due to 📚 **arrears** and 🔁 **backlogs** during my engineering. Even though I got placed in two companies during college, I lost both opportunities because of those arrears.
+  🔍 [About My Job Life](https://engineer-work.github.io/Join-Company/startup/my_career_path.html)
+
+* 🤖 After AI began rapidly advancing—starting around 📅 **2018** and later with tools like 💬 **ChatGPT**, 🌐 **Gemini**, ⚡ **Grok**, 🧑‍💻 **Microsoft Copilot**, 🧠 **Claude**, and 🔍 **DeepSeek**—it became truly reliable and effective around 📅 **2023**.
+
+* 💡 From 📅 **2023**, AI started working almost perfectly for my needs. It has helped me ✅ **validate information**, 🔎 **find the truth**, and 🔄 **rebuild my path** with clarity and confidence.
+
+* 🔮 In the future, 🤖 **AI** and 🦾 **humanoid robots** may create challenges, and my 💼 **current job** could be at risk. However, I believe these technologies will also help me 🚀 **discover new opportunities** and 🔁 **transition into new roles**.
+
+----
+
+* If life is reduced to 💼 job and 💰 money, and marriage is pushed only for financial security 💍, then where is ❤️ real love?
+
+* When money becomes the main reason for relationships, emotions lose their value. 💔
+If everything can be bought, then connection becomes temporary and replaceable. 🤔
+
+* Yes, with money, a person can spend time with many people. 💸
+But quantity is not the same as meaning.
+
+* Choosing one partner is not about limitation—it is about building trust, depth, and a shared life. 🤝
+A committed relationship offers emotional support and stability that money alone cannot provide.
+
+* This mindset is not created by one system alone.
+🏛️ Government shapes economic pressure,
+🎓 Education focuses on earning rather than relationships,
+🙏 Culture and society emphasize marriage as security.
+
+* In the end, the real question is not “why only one person?”
+It is: do you want temporary experiences, or a meaningful and lasting connection? ❤️
+
+---
+
+# Sponsorship
+
+🙏 I would like to sincerely acknowledge the support and sponsorship provided by my mother, **Vasugi**, and my younger brother, **Kishore Kumar**, for the past 9 months during a difficult phase of my career.
+
+💻 As **I currently do not have my own desktop or laptop**, they supported me with access to a laptop, learning resources, food, and other essential needs, which enabled me to continue improving my skills.
+
+📚 With their support, I am currently learning NVIDIA Isaac Sim and ANSYS to build better career opportunities.
+
+💼 I will be able to repay their support once I secure a job and begin earning again.
+
+❤️ I consider their help a valuable investment in my future, and I remain committed to supporting them in return.
+
+
+---
+
+# 🙏 Acknowledgement of My Educational Journey and Family Support Beyond Transactions
+
+🙏 I would like to sincerely acknowledge the journey and support behind my education and career. I completed my Electronic and Communication Engineering studies through an education loan from Syndicate Bank (now merged with Canara Bank).
+
+🎓 From the second year of my engineering studies (around 2012 onwards), I depended on the education loan to continue my college education. Half of the college expenses were also supported and paid by my father, Vajravel P.
+
+💼 After graduation (2016), I worked as a Teleport Engineer with a monthly salary of ₹5,000. My salary was mainly used to repay the education loan and manage responsibilities.
+
+🏥 After about one year (2017), I faced health issues and was no longer able to continue regular payments toward the education loan. This created financial difficulties in my career journey.
+
+🏠 During the three-year gap period (2018–2021), I stayed at home without stable income. During that time, I spent my days studying various technical topics, trying to improve my skills, and depended on the food and daily support provided by my mother, Vasugi. Her care helped me continue during a very difficult period.
+
+💼 Later, I re-entered the software field and continued working to rebuild my career.
+
+📱 During my early working period, I did not make any major personal purchases. I only bought a [Lenovo K10 tablet](https://www.lenovo.com/in/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-k10/len103l0005?orgRef=https%253A%252F%252Fwww.google.com%252F&srsltid=AfmBOorSpA6pxFTUTunhSroVy1uk21Uh7yrOQo6Wr3EwW1oZMNd9uHgM), [Headset](https://www.amazon.in/dp/B09GPKJ2WJ?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1), [XENX P3](https://www.amazon.in/XENX-P3-1060B-Graphics-Sensitivity-Battery-Free/dp/B09PQMHGGT?pd_rd_w=L57xL&content-id=amzn1.sym.9421b22b-cc31-4ab3-8613-15b744037b6c&pf_rd_p=9421b22b-cc31-4ab3-8613-15b744037b6c&pf_rd_r=VE44HK5BG2BC6T22K4JV&pd_rd_wg=UxdLD&pd_rd_r=f92ebeeb-6d84-4eca-bc59-5da5a8af8357&pd_rd_i=B09PQMHGGT&ref_=pd_bap_d_grid_rp_0_1_ec_pr_t&th=1), [Mic](https://www.amazon.in/dp/B0BJ8NPHRD?ref=ppx_yo2ov_dt_b_fed_asin_title) which became my primary tool for learning, studying technical concepts, and continuing skill development during difficult financial conditions.
+
+🙏 I also sincerely acknowledge the continued support of my mother, Vasugi, and my younger brother, Kishore Kumar, who have supported me during recent difficult times (2025–2026) with food, learning resources, and access to a laptop.
+
+💻 With their support, I am currently learning NVIDIA Isaac Sim and ANSYS in 2026 to build better career opportunities.
+
+💼 Once I secure stable employment and begin earning again, I am committed to repaying all support received, clearing responsibilities, and taking care of my family in return.
+
+❤️ I consider all their sacrifices and help as a valuable investment in my future, and I remain deeply grateful. for this what title?
+
+💡 I do not include personal purchase or order history 📦 from platforms such as Amazon 🛒, Flipkart 🛍️, Swiggy 🍔, Zomato 🍽️, or local shops 🏪 in GitHub 💻, as GitHub is intended for showcasing skills 🧠, projects 🛠️, code repositories 📂, and technical work 📚.
+
+🚫 This platform is not meant for transactional data 💳 or shopping records 🧾, but for learning 📖, development ⚙️, and engineering growth 📈.
+
+⏳ If, in the future, such companies provide official free APIs 🔗 that allow secure integration 🔐 of personal application records or purchase data with GitHub, I may consider using them appropriately at that time 🤝.
+
+🙏 Until then, I focus only on tools 🧰, technologies 💻, and skills 🚀 that help in my learning and career development 🎯.
+
+----
+
+# ⚖️ Pain of Caste Judgment & Legal Equality in India 🇮🇳
+
+In India, caste-based judgment caused pain for many people in childhood 👶, school 🏫, college 🎓, office 💼, and society 🌍 through bullying, exclusion, pressure, and unfair bias 😞.
+This pain ranged from low confidence and stress to blocked opportunities, with many experiencing **5/10 to 10/10 hardship** depending on place and situation 🔴.
+India made a historic legal change on **26 January 1950** when the Constitution came into force 🇮🇳📜, strongly shaped by B. R. Ambedkar and other leaders.
+Articles **14, 15, 16, and 17** guaranteed equality ⚖️, banned caste discrimination 🚫, and abolished untouchability ⛓️❌ under law.
+Today, social problems can still exist 😔, but legally no one is “high” or “low” caste—your talent, character, and actions define you 🌱🚀.
+
+
+
+
