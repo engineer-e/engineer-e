@@ -118,7 +118,6 @@ flowchart TD
 
 ---
 
-
 ## 🎖️ YOUR MISSION
 
 - 🗺️ Explore all 22 available levels.
