@@ -35,7 +35,7 @@
 
 ---
 
-[![Watch the video](images/learn_university.png)](https://youtu.be/jBfvXIKImGw?si=Dwph0TYSRBwS6_vQ)
+[![Watch the video](https://raw.githubusercontent.com/engineer-e/engineer-e/refs/heads/main/images/learn_university.png)](https://youtu.be/jBfvXIKImGw?si=Dwph0TYSRBwS6_vQ)
 
 
 
