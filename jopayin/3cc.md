@@ -6,6 +6,15 @@
 Be the one who breaks the cycle, not continues it.](https://engineer-work.github.io/Join-Company/war_prediction/human_uncertainty_pain_based_on_eduction.html) [💸🤑💰](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)
 
 
+# Money 💰, invention ⚙️, power ⚖️, and scientific thought 🧠 can create progress 📚 — but when driven by greed, they can also lead to colonialism 🏴, slavery ⛓️, war ⚔️, control 🎭, and suffering 🌍🔥😞.
+
+| Iron Man                                                                              | Avengers: Age of Ultron                                                               | Captain America: Civil War                                                            | Captain America: The Winter Soldier                                                   | Black Panther                                                                         | Spider-Man: Far From Home                                                             |
+ | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| [![Watch the video](https://img.youtube.com/vi/PjJofEuSA78/maxresdefault.jpg)](https://youtu.be/PjJofEuSA78?si=dof6ACg8fpsr8yZ_&utm_source=chatgpt.com) | [![Watch the video](https://img.youtube.com/vi/geqQSuFHFfk/hqdefault.jpg)](https://youtu.be/geqQSuFHFfk?si=aEEdeo3l_MlNaOq7&utm_source=chatgpt.com) | [![Watch the video](https://img.youtube.com/vi/JmjRhmk800U/maxresdefault.jpg)](https://youtu.be/JmjRhmk800U?si=42lHdvIAX3XMb1kq&utm_source=chatgpt.com) | [![Watch the video](https://img.youtube.com/vi/3ru5wM7fl7g/maxresdefault.jpg)](https://youtu.be/3ru5wM7fl7g?si=89CRgiE27mlWnqSk&utm_source=chatgpt.com) | [![Watch the video](https://img.youtube.com/vi/PyY_tjhFNBg/maxresdefault.jpg)](https://youtu.be/PyY_tjhFNBg?si=XKsc0ESz6knjwgt8&utm_source=chatgpt.com) | [![Watch the video](https://img.youtube.com/vi/xnJH298LQVA/maxresdefault.jpg)](https://youtu.be/xnJH298LQVA?si=IwnrsOgv8STCt1ri&utm_source=chatgpt.com) |
+| Money 💰 + invention ⚙️ causing war ⚔️ and suffering 😞                               | Scientific thought 🧠 becoming destruction 🔥                                         | Power ⚖️ needing accountability                                                       | Control systems 🛰️ turning into oppression ⛓️                                        | Colonialism 🏴, stolen resources, inequality 🌍                                       | Illusion 🎭 shaping truth and controlling minds 🧠                                    |
+
+
+---
 
 
 ---
