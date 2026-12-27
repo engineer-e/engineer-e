@@ -13,7 +13,7 @@ Be the one who breaks the cycle, not continues it.](https://engineer-work.github
 
 
 
-|  ![](https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png)| <img src="https://static1.colliderimages.com/wordpress/wp-content/uploads/2023/02/eric-bana-hulk.jpeg" width="700" />  | ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9fa58aab-7b0a-45d5-88df-1d1cbfc65d89/diulhn4-f5121d21-a245-40ed-94a9-fbd8a32087ab.png/v1/fill/w_698,h_1146/hulk__28post_sakaar_29__28marvelcinematicuniverse__by_elijah1ofakind_diulhn4-pre.png) |
+|  ![](https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png)| <img src="https://static1.colliderimages.com/wordpress/wp-content/uploads/2023/02/eric-bana-hulk.jpeg" width="700" />  | ![](https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png) |
 | :---: | :---: |  :---: | 
 |   | | |
 
