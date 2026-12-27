@@ -8,7 +8,9 @@ Be the one who breaks the cycle, not continues it.](https://engineer-work.github
 
 # Money 💰, invention ⚙️, power ⚖️, and scientific thought 🧠 can create progress 📚 — but when driven by greed, they can also lead to colonialism 🏴, slavery ⛓️, war ⚔️, control 🎭, and suffering 🌍🔥😞.
 
-![](https://wallpapers.com/images/hd/marvel-the-hulk-avengers-rcjp7rol2j8rb5ul.jpg)
+| ![](https://th.bing.com/th/id/OIP.ReyVj6bAqyf-SPccFnz-ugHaDt?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3) <br> ![](https://upload.wikimedia.org/wikipedia/en/a/aa/Hulk_%28circa_2019%29.png)| ![](https://static1.colliderimages.com/wordpress/wp-content/uploads/2023/02/eric-bana-hulk.jpeg)  |
+| :---: | :---: |
+|   | |
 
 | Iron Man                                                                              | Avengers: Age of Ultron                                                               | Captain America: Civil War                                                            | Captain America: The Winter Soldier                                                   | Black Panther                                                                         | Spider-Man: Far From Home                                                             |
  | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
