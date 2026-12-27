@@ -253,5 +253,7 @@ Be the one who breaks the cycle, not continues it.](https://engineer-work.github
 
 [![](https://raw.githubusercontent.com/engineer-work/engineer-work/refs/heads/main/image/hulk%20d1.png)](https://youtu.be/VtSM26dLgr0?si=HhGLIrbNfis5OQ_Z&t=107)
 
+![](https://static0.srcdn.com/wordpress/wp-content/uploads/2024/10/doctor-doom-in-marvel-comics-secret-wars-event.jpg)
+
  
 
