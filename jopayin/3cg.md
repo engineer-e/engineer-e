@@ -1,6 +1,18 @@
+# I only like to do Work From Home 🏠💻, I don’t believe anyone 🤐 due to toxic culture⚠️🔥.
 
+🎓 The [education system](https://github.com/engineer-work/Join-Company/blob/main/education_system/education_system.md) I went through did not meet international standards.
 
-Marks and Grades during School and College 🎒📚🏫📝📊🎓📈😅  
+🤖 However, using Gemini AI and AI agents, I can build simulators, games, and emulators, and they can perform these tasks with ease. This raises an important question: **What role will humans have in the future of work?**
+
+💻 I have worked for approximately 6 years as a Software Developer and 1 year as a Teleport Engineer.
+
+🔍 Currently, I am unemployed and searching for a good, safe, and stable job where I can learn, contribute, and grow professionally.
+
+🌱 I believe in continuous self-learning, practical engineering, and building real-world solutions.
+
+---
+
+# Marks and Grades during School and College 🎒📚🏫📝📊🎓📈😅  
 
 # Electronics and Communication Engineering  [Grades](https://github.com/engineer-e/Electronic-and-Communication-Engineer/blob/main/README.md)
 
