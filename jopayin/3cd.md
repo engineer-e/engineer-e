@@ -1,7 +1,7 @@
 
 # I only like to do Work From Home 🏠💻, I don’t believe anyone 🤐 due to toxic culture⚠️🔥.
 
-🎓 The education system I went through did not meet international standards.
+🎓 The [education system](https://github.com/engineer-work/Join-Company/blob/main/education_system/education_system.md) I went through did not meet international standards.
 
 🤖 However, using Gemini AI and AI agents, I can build simulators, games, and emulators, and they can perform these tasks with ease. This raises an important question: **What role will humans have in the future of work?**
 
