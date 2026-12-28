@@ -1,5 +1,5 @@
 
-  I only like to do Work From Home 🏠💻, I don’t believe anyone 🤐 due to toxic culture⚠️🔥.
+# I only like to do Work From Home 🏠💻, I don’t believe anyone 🤐 due to toxic culture⚠️🔥.
 
 |  [💸🤑💰 **Donate**](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html) 🎯 [Childhood Memory](https://engineer-e.github.io/Childhood-Memory/)  | [<img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="24" alt="ORCID">](https://orcid.org/0009-0001-3787-2860) I only like to do Work From Home 🏠💻, I don’t believe anyone 🤐 due to [toxic culture](https://youtu.be/d1WO9kAuysg?si=x9uCbI07CMRga4yi) ⚠️🔥. | [![Watch the video](https://img.youtube.com/vi/5O2KDzq1rks/default.jpg)](https://youtu.be/5O2KDzq1rks?si=dFjYcuMNb6cb-aSx) [![Watch the video](https://img.youtube.com/vi/JrKCGFMr1Dw/default.jpg)](https://youtu.be/JrKCGFMr1Dw?si=y5u7PcjoJ7ES4elp) [![Watch the video](https://img.youtube.com/vi/BblraEtrFLI/default.jpg)](https://youtu.be/BblraEtrFLI?si=d08mjEUikCCc-Ii4) <br>🌍 [My Life Journey: Lessons and Perspectives Shaped by Education, Career, and Life](https://chatgpt.com/share/6a6decf1-d5ec-83ee-a82f-9e906b3925ab) |
 | :---: | :---: | :--- |
