@@ -143,7 +143,7 @@ flowchart TD
 <summary>
 <p align="center">
   <b>🔥 THE ADVENTURE STARTS HERE 🔥</b><br/>
-  Made with ❤️ by engineer-e
+  Made with ❤️ by <a href="https://github.com/engineer-e">engineer-e</a> , <a href="https://github.com/engineer-work">engineer-work</a>
 </p>  
 </summary>
   
