@@ -319,7 +319,7 @@ Here is the standardized, specification-accurate terminology for each of the dom
 > * **Hardware & IC Design:** Synthesizable RTL design, testbench verification, analog/mixed-signal schematic analysis, RF/microwave propagation concepts, and multi-layer PCB design considerations.
 > * **Simulation & Real-Time Graphics:** First-principles physics engines, multiphysics and electromagnetic field visualizers, real-time 3D rendering (JavaScript, WebGL2, Three.js, GLSL), and hardware/system behavior emulation.
 > * **Technical Documentation:** Structured engineering specifications, mathematical formulations (KaTeX/LaTeX), and interactive browser-based technical manuals.
-> * **Portfolio & Repositories:** [engineer-work.github.io/Join-Company](https://engineer-work.github.io/Join-Company/) | ORCID: `0009-0001-3787-2860` | [Career Path](https://engineer-work.github.io/Join-Company/startup/my_career_path.html)
+> * **Portfolio & Repositories:** [engineer-work.github.io/Join-Company](https://engineer-work.github.io/Join-Company/) | ORCID: `0009-0001-3787-2860` | [Career Path](https://engineer-work.github.io/Join-Company/startup/my_career_path.html) | [Education Path](https://github.com/engineer-e/Electronic-and-Communication-Engineer/blob/main/README.md)
 > 
 > 
 
