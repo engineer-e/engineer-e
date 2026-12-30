@@ -225,6 +225,8 @@ flowchart TD
 | 1 |  [Computer Graphics with Modern OpenGL and C++](https://www.udemy.com/course/graphics-with-modern-opengl/) | <a href="https://github.com/engineer-e/Computer-Graphics-with-Modern-OpenGL-and-Cpp/blob/master/README.md"><img src="https://raw.githubusercontent.com/engineer-e/Computer-Graphics-with-Modern-OpenGL-and-Cpp/refs/heads/master/images/output/final/sky3.png" width="100px"></img></a> | [completed](https://www.udemy.com/certificate/UC-59008625-ea7a-49b7-b59c-a4289530d262/) |
 | 2 | [LearnOpenGL](https://learnopengl.com/) | <a href="https://github.com/engineer-e/LearnOpenGLPractice/blob/master/README.md"><img src="https://raw.githubusercontent.com/engineer-e/LearnOpenGLPractice/refs/heads/master/image/8/2022/7.area_light/2.multiple_area_light/1.png" width="100px"></img></a>  | |
 
+**Example** - Application like "Nvidia Omniverse, Unity, Unreal" which created from scratch by Google AI Studio in 5 hours using proper prompt [WebGL Cad](https://cad-webgl.ai.studio/) . this CAD software just create my given prompt, no human coding.
+
 [evl](https://legacy.evl.uic.edu/pubs/1614), [utah](https://graphics.cs.utah.edu/courses/)
 
 ## RayTracing
