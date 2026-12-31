@@ -1,4 +1,4 @@
-$\color{red}{\text{Red text}}$
+$\color{red}{\text{WARNING : }}$
 💰 **I do not work for money alone**. *I do not want anyone to control me or my activities through money*. If, **I am expected to work for money** , I **require proper documentation, transparency, and validation** from qualified professionals with good character, like me, across Engineering, Science, Medicine, Police, the Army, Lawyer and other fields of work. 📄🔍⚖️👨‍🔬👨‍💻👨‍⚕️👮‍♂️.
 
 ---
