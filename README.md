@@ -1,3 +1,8 @@
+$\color{red}{\text{Red text}}$
+💰 **I do not work for money alone**. *I do not want anyone to control me or my activities through money*. If, **I am expected to work for money** , I **require proper documentation, transparency, and validation** from qualified professionals with good character, like me, across Engineering, Science, Medicine, Police, the Army, Lawyer and other fields of work. 📄🔍⚖️👨‍🔬👨‍💻👨‍⚕️👮‍♂️.
+
+---
+
 **My Wish is SpaceShip**, *[Money to Make that SpaceShip from that, I use for my daily needs and activity](https://engineer-e.github.io/Nvidia-Learning/donate/donate.html)*. , With 100% Good Health and Wealth support to travel in Space to **Find the Hidden Truth**. Develop an **ultra-safe** spaceship with comprehensive 20-year warranty and guarantee coverage for all critical components. The spacecraft shall be equipped with autonomous (Humanoid) robotic systems that enable self-monitoring, **self-healing**, and continuous operation for long-duration space missions.
 
 ![](https://raw.githubusercontent.com/engineer-e/engineer-e/refs/heads/main/images/spaceship.webp)
