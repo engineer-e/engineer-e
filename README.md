@@ -445,8 +445,14 @@ It is generally considered negative when it involves deception, exploitation, di
 
 ## How Noble price Community - Cheats whole world or Not ???  
 
+
+
+
+
+
+
 | Tamil | English |
 | --- | --- |
 | [![Watch the video](https://img.youtube.com/vi/JSsD2m7rz9Q/maxresdefault.jpg)](https://youtu.be/JSsD2m7rz9Q?si=phSsy8yGUjA-dv-l) | [![Watch the video](https://img.youtube.com/vi/tYhmxxBNf5g/maxresdefault.jpg)](https://youtu.be/tYhmxxBNf5g) | 
-
+| [![Watch the video](https://img.youtube.com/vi/goa0ETfSAIM/maxresdefault.jpg)](https://youtu.be/goa0ETfSAIM?si=DZobKN2K1Xiw7bCy) | [![Watch the video](https://img.youtube.com/vi/E1k1fDlItoE/maxresdefault.jpg)](https://youtu.be/E1k1fDlItoE?si=EvmhF38eCtfAudYt) |
 
