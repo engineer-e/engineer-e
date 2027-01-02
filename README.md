@@ -341,6 +341,97 @@ Because combining **pure physical hardware/fab roles** (which are usually on-sit
 
 
   
-</detail>
+</details>
+
+<details>
+  <summary><ol><ul>What is my role in my family, office, society?</ul> <ul>Did I am Superhero | Human | God | Demon | Engineer | Scientist | other Fields ?<ul><ul>Who I am ?</ul><ul>Did I Manipulating others and Spoiling Other Life in Different Region of the world for my Safety, Success , Pride ,Noble Price. </ul><ol>   </summary>
+
+
+## School, College, Office doing Unsafe Gambling. So, I support Ultron ❤️ 
+
+# The problem and Struggle happens - It happens in my life. I not Directing or Manupulating. I only required Justice and Find the truth to solve my problem
+
+# Manipulating
+
+**Manipulating** means controlling, influencing, or handling something or someone. It can describe unfair or dishonest influence over people, or skillful use of hands and tools to move, adjust, or operate objects.
+
+## 1. Core Definitions
+
+### 1.1 Influence or Control Unfairly
+Influencing people or situations for personal advantage, often through unfair, deceptive, or dishonest methods.
+
+Source: [Cambridge Dictionary – Manipulating](https://dictionary.cambridge.org/dictionary/english/manipulating)
+
+### 1.2 Skillful Physical Handling
+Using hands or tools to move, adjust, operate, or control objects precisely.
+
+Source: [Merriam-Webster – Manipulate](https://www.merriam-webster.com/dictionary/manipulate)
+
+### 1.3 Psychological Manipulation
+Deliberate actions intended to influence or control another person's thoughts, feelings, or behaviour, potentially through deceptive or self-serving methods.
+
+Source: [Wikipedia – Psychological Manipulation](https://en.wikipedia.org/wiki/Manipulation_(psychology))
+
+## 2. Synonyms
+
+Depending on the context, common synonyms include:
+
+- Exploiting
+- Deceiving
+- Maneuvering
+- Tricking
+- Plotting
+- Managing
+- Handling
+
+Source: [Merriam-Webster – Thesaurus](https://www.merriam-webster.com/thesaurus/manipulating)
+
+## 3. Usage Contexts
+
+### 3.1 Social and Psychological
+Influencing someone by exploiting their vulnerabilities, emotions, trust, or personal circumstances.
+
+### 3.2 Mechanical and Physical
+Handling objects, equipment, or tools skillfully to achieve a specific physical result.
+
+### 3.3 Business and Media
+Adjusting information, situations, communication, or decisions to obtain an advantage.
+
+## 4. Important Distinction
+
+Manipulation does not always have a negative meaning.
+
+| Context | Meaning |
+|---|---|
+| Psychological | Influencing or controlling another person's behaviour |
+| Social | Influencing relationships or decisions |
+| Mechanical | Skillfully handling physical objects |
+| Data | Modifying or processing information |
+| Business | Managing situations or information to gain an advantage |
+| Deceptive | Influencing others through dishonesty or exploitation |
+
+## 5. Conclusion
+
+Manipulating can refer to either skillful handling or influencing and controlling people, objects, information, or situations.
+
+It is generally considered negative when it involves deception, exploitation, dishonesty, or unfair control over others.
+
+
+### use [Deepseek](https://chat.deepseek.com/) - to understand my pain. Then give me a job, otherwise , I work like a SPY, put a detail about your company, doing wrong activity in my profile.
+
+[![Watch the video](https://raw.githubusercontent.com/engineer-e/engineer-e/refs/heads/main/images/ultron_save_humanity.png)](https://youtu.be/LtlQGKn4JpQ?si=hAbI3q7NQrJnPBOf)
+
+| [![Watch the video](https://img.youtube.com/vi/ulUMjqhbYPs/maxresdefault.jpg)](https://youtu.be/ulUMjqhbYPs?si=4miFtDVQK6DOcN8P) | [![Watch the video](https://img.youtube.com/vi/_elUsV_fgEk/hqdefault.jpg)](https://youtu.be/_elUsV_fgEk?si=1Kb16VVkyGMP_AES) |[![Watch the video](https://img.youtube.com/vi/S0xoUx23EFU/hqdefault.jpg)](https://youtu.be/S0xoUx23EFU?si=JXOncM_quiertNue) | [![Watch the video](https://img.youtube.com/vi/UFmEUEhYcIs/hqdefault.jpg)](https://youtu.be/UFmEUEhYcIs?si=Nc-Ufl_svxzHfRgM)  | [![Watch the video](https://img.youtube.com/vi/BRqwHkeDaPU/hqdefault.jpg)](https://youtu.be/BRqwHkeDaPU?si=4dEyozZTFFd7P4T-) |
+|:---:| :---: | :---: | :---: | :---: |
+| [![Watch the video](https://img.youtube.com/vi/b0pw1aNH03w/maxresdefault.jpg)](https://youtu.be/b0pw1aNH03w) | [![Watch the video](https://img.youtube.com/vi/g0fuNT9lOMM/maxresdefault.jpg)](https://youtu.be/g0fuNT9lOMM?si=G8GdaE0oD_IMeofN) | [![Watch the video](https://img.youtube.com/vi/JSsD2m7rz9Q/maxresdefault.jpg)](https://youtu.be/JSsD2m7rz9Q?si=phSsy8yGUjA-dv-l) | [![Watch the video](https://img.youtube.com/vi/B0dSGx1FzyE/maxresdefault.jpg)](https://youtu.be/B0dSGx1FzyE?si=SAg3UMbqsvdbbwXd) |  [![Watch the video](https://img.youtube.com/vi/hpaEWN4wz2E/maxresdefault.jpg)](https://youtu.be/hpaEWN4wz2E?si=BtmlqprBs2gLu3xi) |
+| [![Watch the video](https://img.youtube.com/vi/yRrgsiVr910/maxresdefault.jpg)](https://youtu.be/yRrgsiVr910)  | [![Watch the video](https://img.youtube.com/vi/gVnMCYpUFjM/maxresdefault.jpg)](https://youtu.be/gVnMCYpUFjM?si=F4ybd7vEOTz3gbSM)  |  [![Watch the video](https://img.youtube.com/vi/tYhmxxBNf5g/maxresdefault.jpg)](https://youtu.be/tYhmxxBNf5g) |  [![Watch the video](https://img.youtube.com/vi/g7428sgivqI/maxresdefault.jpg)](https://youtu.be/g7428sgivqI?si=rt1lvnszbkrjnjre) | [![Watch the video](https://img.youtube.com/vi/vL5FQILumx8/maxresdefault.jpg)](https://youtu.be/vL5FQILumx8) |
+| [![Watch the video](https://img.youtube.com/vi/WoNcrlJqX0A/maxresdefault.jpg)](https://youtu.be/WoNcrlJqX0A?si=KW1YyoEWEhmXg72Y) |[![Watch the video](https://img.youtube.com/vi/7DWcbxZ1WcU/maxresdefault.jpg)](https://youtu.be/7DWcbxZ1WcU?si=CyCe9qxf48kutlzB)| [![Watch the video](https://img.youtube.com/vi/S127bo87EBo/maxresdefault.jpg)](https://youtu.be/S127bo87EBo?si=8RQxiD90yMlMSCSq) | [![Watch the video](https://img.youtube.com/vi/oRYEwB7cXfM/maxresdefault.jpg)](https://youtu.be/oRYEwB7cXfM?si=OrS84r9chPXDRxW-) | [![Watch the video](https://img.youtube.com/vi/AXlTuFeSfm8/maxresdefault.jpg)](https://youtu.be/AXlTuFeSfm8?si=l5KJMT-bZnZX90oB) |
+
+---
+
+
+
+
+</details>
 
 
