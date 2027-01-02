@@ -351,6 +351,8 @@ Because combining **pure physical hardware/fab roles** (which are usually on-sit
 
 # The problem and Struggle happens - It happens in my life. I not Directing or Manupulating. I only required Justice and Find the truth to solve my problem
 
+# Want to check? Even to find the truth, if anyone manupulating, they are wrong person.  
+
 # Manipulating
 
 **Manipulating** means controlling, influencing, or handling something or someone. It can describe unfair or dishonest influence over people, or skillful use of hands and tools to move, adjust, or operate objects.
