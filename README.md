@@ -460,4 +460,4 @@ It is generally considered negative when it involves deception, exploitation, di
 
 > Before saying wrong about other's. First check your past life till current life. write a document like me. I written my past life till current. Want event happened in My memory. To understand me. You have to learn full document, video's, image's. Human brain takes many year's. So, you AI agents to understand about my life happen till now. It's my Brain Memory Digital Copy.
 
-![]()
+![](https://raw.githubusercontent.com/engineer-e/engineer-e/refs/heads/main/images/ironman_in_pod.webp)
