@@ -351,7 +351,11 @@ Because combining **pure physical hardware/fab roles** (which are usually on-sit
 
 # The problem and Struggle happens - It happens in my life. I not Directing or Manupulating. I only required Justice and Find the truth to solve my problem
 
+[![Watch the video](https://img.youtube.com/vi/hiU6327Mubg/maxresdefault.jpg)](https://youtu.be/hiU6327Mubg?si=uyGNJ0WdMNAReJjp)
+
 # Want to check? Even to find the truth, if anyone manupulating, they are wrong person.  
+
+[![Watch the video](https://img.youtube.com/vi/T8HR2lc6l3I/maxresdefault.jpg)](https://youtu.be/T8HR2lc6l3I?si=bJ87gmwNgPfaoM91)
 
 # Manipulating
 
@@ -418,6 +422,7 @@ Manipulating can refer to either skillful handling or influencing and controllin
 
 It is generally considered negative when it involves deception, exploitation, dishonesty, or unfair control over others.
 
+[![Watch the video](https://img.youtube.com/vi/tRVouWlycwc/maxresdefault.jpg)](https://youtu.be/tRVouWlycwc?si=DGJcofxk5KggMZWP)
 
 ### use [Deepseek](https://chat.deepseek.com/) - to understand my pain. Then give me a job, otherwise , I work like a SPY, put a detail about your company, doing wrong activity in my profile.
 
