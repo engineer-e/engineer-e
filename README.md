@@ -456,3 +456,8 @@ It is generally considered negative when it involves deception, exploitation, di
 | [![Watch the video](https://img.youtube.com/vi/JSsD2m7rz9Q/maxresdefault.jpg)](https://youtu.be/JSsD2m7rz9Q?si=phSsy8yGUjA-dv-l) | [![Watch the video](https://img.youtube.com/vi/tYhmxxBNf5g/maxresdefault.jpg)](https://youtu.be/tYhmxxBNf5g) | 
 | [![Watch the video](https://img.youtube.com/vi/goa0ETfSAIM/maxresdefault.jpg)](https://youtu.be/goa0ETfSAIM?si=DZobKN2K1Xiw7bCy) | [![Watch the video](https://img.youtube.com/vi/E1k1fDlItoE/maxresdefault.jpg)](https://youtu.be/E1k1fDlItoE?si=EvmhF38eCtfAudYt) |
 
+# Hello, Innocent New Born Baby or Grown Humans in any field, I not born to save your life. Since, I not able to save my life itself.
+
+> Before saying wrong about other's. First check your past life till current life. write a document like me. I written my past life till current. Want event happened in My memory. To understand me. You have to learn full document, video's, image's. Human brain takes many year's. So, you AI agents to understand about my life happen till now. It's my Brain Memory Digital Copy.
+
+![]()
